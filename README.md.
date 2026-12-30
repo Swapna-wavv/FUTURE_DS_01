@@ -1,36 +1,37 @@
 # Business Sales Performance Analytics
 
 ## Project Overview
-This project analyzes business sales data as part of the Future Interns Data Science & Analytics Internship — Task 1.
+This project was completed as part of the Future Interns Data Science & Analytics Internship — Task 1.
 
-The goal is to identify sales trends, top-performing products, and regional and category performance using data analysis and visualization.
+The goal is to analyze business sales data, identify sales trends, find top-performing products, and compare regional and product category performance.
 
 ## Tools Used
 - Google Sheets
 - Microsoft Excel
-- Pivot tables, formulas, and charts
+- Formulas, charts, and pivot tables
 
 ## Key Performance Indicators
 - **Total Sales:** 2,297,200.86
 - **Total Profit:** 286,397.02
 - **Total Quantity Sold:** 37,873
 
-## Key Insights
-- **Top Region:** West recorded the highest sales.
-- **Top Category:** Technology generated the highest category sales.
+## Key Business Insights
+- **Best-Performing Region:** West recorded the highest sales.
+- **Top Product Category:** Technology generated the highest category sales.
 - **Top Product:** Canon imageCLASS 2200 Advanced Copier had the highest product sales.
-- **Improvement Opportunity:** South recorded the lowest regional sales and could be investigated for further growth opportunities.
+- **Improvement Opportunity:** South recorded the lowest regional sales and could be explored for further growth opportunities.
 
 ## Project Deliverables
 - Sales data workbook
 - Sales analysis tables
 - Monthly sales trend chart
-- Regional and product category charts
+- Regional sales chart
+- Product category sales chart
 - Business insights and recommendations
 
-## Internship
-Future Interns — Data Science & Analytics Internship  
-Task 1: Business Sales Performance Analytics
+## Internship Details
+**Program:** Future Interns — Data Science & Analytics Internship  
+**Task:** Task 1 — Business Sales Performance Analytics
 
 ## Author
 Swapna R.
